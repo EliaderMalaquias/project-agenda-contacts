@@ -61,7 +61,7 @@ namespace agenda_contact_project.model
         {
             if (!ContactExist(nameOrPhone))
             {
-                Console.WriteLine("User Not Exist!");
+                Console.WriteLine("Contact Not Exist!");
             }
             var contact = GetContactByPhoneOrName(nameOrPhone);
             contactsSystem.Remove(contact!);
