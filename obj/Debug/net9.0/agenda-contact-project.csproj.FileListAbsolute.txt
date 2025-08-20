@@ -1,0 +1,14 @@
+C:\Users\Eli\Desktop\projects\agenda-contact-project\bin\Debug\net9.0\agenda-contact-project.exe
+C:\Users\Eli\Desktop\projects\agenda-contact-project\bin\Debug\net9.0\agenda-contact-project.deps.json
+C:\Users\Eli\Desktop\projects\agenda-contact-project\bin\Debug\net9.0\agenda-contact-project.runtimeconfig.json
+C:\Users\Eli\Desktop\projects\agenda-contact-project\bin\Debug\net9.0\agenda-contact-project.dll
+C:\Users\Eli\Desktop\projects\agenda-contact-project\bin\Debug\net9.0\agenda-contact-project.pdb
+C:\Users\Eli\Desktop\projects\agenda-contact-project\obj\Debug\net9.0\agenda-contact-project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Eli\Desktop\projects\agenda-contact-project\obj\Debug\net9.0\agenda-contact-project.AssemblyInfoInputs.cache
+C:\Users\Eli\Desktop\projects\agenda-contact-project\obj\Debug\net9.0\agenda-contact-project.AssemblyInfo.cs
+C:\Users\Eli\Desktop\projects\agenda-contact-project\obj\Debug\net9.0\agenda-contact-project.csproj.CoreCompileInputs.cache
+C:\Users\Eli\Desktop\projects\agenda-contact-project\obj\Debug\net9.0\agenda-contact-project.dll
+C:\Users\Eli\Desktop\projects\agenda-contact-project\obj\Debug\net9.0\refint\agenda-contact-project.dll
+C:\Users\Eli\Desktop\projects\agenda-contact-project\obj\Debug\net9.0\agenda-contact-project.pdb
+C:\Users\Eli\Desktop\projects\agenda-contact-project\obj\Debug\net9.0\agenda-contact-project.genruntimeconfig.cache
+C:\Users\Eli\Desktop\projects\agenda-contact-project\obj\Debug\net9.0\ref\agenda-contact-project.dll
